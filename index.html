@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mauritania Embassy Moscow - Official Website</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="https://via.placeholder.com/50x50/2c5aa0/ffffff?text=ME" alt="Embassy Logo">
+                <span>Mauritania Embassy Moscow</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link active" data-section="home">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#services" class="nav-link" data-section="services">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#ambassador" class="nav-link" data-section="ambassador">Word Ambassador</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link" data-section="contact">Contact Us</a>
+                </li>
+                <li class="nav-item">
+                    <button class="login-btn" onclick="openLoginModal()">Login</button>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Container -->
+    <main class="main-content">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <!-- Hero Section -->
+            <div class="hero">
+                <div class="hero-content" data-aos="fade-right" data-aos-duration="1000">
+                    <h1>Welcome to the Embassy of the Islamic Republic of Mauritania in Moscow</h1>
+                    <p>Strengthening diplomatic relations and serving our citizens in the Russian Federation</p>
+                    <div class="hero-buttons">
+                        <a href="#services" class="btn btn-primary" data-section="services">Our Services</a>
+                        <a href="#contact" class="btn btn-secondary" data-section="contact">Contact Us</a>
+                    </div>
+                </div>
+                <div class="hero-image" data-aos="fade-left" data-aos-duration="1000">
+                    <img src="Embassyphoto.jpg" alt="Mauritania Flag">
+                </div>
+            </div>
+
+            <!-- Features Section -->
+            <div class="features">
+                <div class="container">
+                    <h2 data-aos="fade-up" data-aos-duration="800">Our Mission</h2>
+                    <div class="features-grid">
+                        <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                            <i class="fas fa-handshake"></i>
+                            <h3>Diplomatic Relations</h3>
+                            <p>Strengthening bilateral relations between Mauritania and Russia</p>
+                        </div>
+                        <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                            <i class="fas fa-users"></i>
+                            <h3>Citizen Services</h3>
+                            <p>Providing comprehensive services to Mauritanian citizens</p>
+                        </div>
+                        <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                            <i class="fas fa-globe"></i>
+                            <h3>Cultural Exchange</h3>
+                            <p>Promoting cultural understanding and cooperation</p>
+                        </div>
+                        <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+                            <i class="fas fa-shield-alt"></i>
+                            <h3>Consular Protection</h3>
+                            <p>Ensuring the safety and rights of our citizens abroad</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section Divider -->
+            <div class="section-divider"></div>
+
+            <!-- News Section -->
+            <div class="news">
+                <div class="container">
+                    <h2 data-aos="fade-up" data-aos-duration="800">Latest News & Updates</h2>
+                    <div class="news-grid">
+                        <article class="news-card" data-aos="fade-up" data-aos-delay="100">
+                            <img src="https://via.placeholder.com/300x200/2c5aa0/ffffff?text=News+1" alt="News 1">
+                            <div class="news-content">
+                                <h3>Diplomatic Meeting with Russian Officials</h3>
+                                <p>Recent discussions on strengthening bilateral cooperation between Mauritania and Russia.</p>
+                                <span class="news-date">December 15, 2024</span>
+                            </div>
+                        </article>
+                        <article class="news-card" data-aos="fade-up" data-aos-delay="200">
+                            <img src="https://via.placeholder.com/300x200/2c5aa0/ffffff?text=News+2" alt="News 2">
+                            <div class="news-content">
+                                <h3>Cultural Exchange Program</h3>
+                                <p>New initiatives to promote cultural understanding between our nations.</p>
+                                <span class="news-date">December 10, 2024</span>
+                            </div>
+                        </article>
+                        <article class="news-card" data-aos="fade-up" data-aos-delay="300">
+                            <img src="https://via.placeholder.com/300x200/2c5aa0/ffffff?text=News+3" alt="News 3">
+                            <div class="news-content">
+                                <h3>Consular Services Update</h3>
+                                <p>Important updates regarding passport and visa services for Mauritanian citizens.</p>
+                                <span class="news-date">December 5, 2024</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section Divider -->
+            <div class="section-divider"></div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section">
+            <div class="page-header">
+                <div class="container">
+                    <h1 data-aos="fade-up" data-aos-duration="800">Our Services</h1>
+                    <p data-aos="fade-up" data-aos-delay="200">Comprehensive consular and diplomatic services for Mauritanian citizens and visitors</p>
+                </div>
+            </div>
+
+            <div class="services-section">
+                <div class="container">
+                    <div class="services-grid">
+                        <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                            <div class="service-icon">
+                                <i class="fas fa-passport"></i>
+                            </div>
+                            <h3>Passport Services</h3>
+                            <ul>
+                                <li>New passport applications</li>
+                                <li>Passport renewal</li>
+                                <li>Passport replacement</li>
+                                <li>Emergency travel documents</li>
+                            </ul>
+                            <div class="service-info">
+                                <p><strong>Processing Time:</strong> 15-20 business days</p>
+                                <p><strong>Required Documents:</strong> Application form, photos, supporting documents</p>
+                            </div>
+                        </div>
+
+                        <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                            <div class="service-icon">
+                                <i class="fas fa-stamp"></i>
+                            </div>
+                            <h3>Visa Services</h3>
+                            <ul>
+                                <li>Tourist visa applications</li>
+                                <li>Business visa processing</li>
+                                <li>Student visa assistance</li>
+                                <li>Visa extensions</li>
+                            </ul>
+                            <div class="service-info">
+                                <p><strong>Processing Time:</strong> 5-10 business days</p>
+                                <p><strong>Required Documents:</strong> Passport, application form, invitation letter</p>
+                            </div>
+                        </div>
+
+                        <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                            <div class="service-icon">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <h3>Document Authentication</h3>
+                            <ul>
+                                <li>Birth certificate authentication</li>
+                                <li>Marriage certificate legalization</li>
+                                <li>Educational document verification</li>
+                                <li>Power of attorney notarization</li>
+                            </ul>
+                            <div class="service-info">
+                                <p><strong>Processing Time:</strong> 3-5 business days</p>
+                                <p><strong>Required Documents:</strong> Original documents, translation if needed</p>
+                            </div>
+                        </div>
+
+                        <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                            <div class="service-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h3>Consular Protection</h3>
+                            <ul>
+                                <li>Emergency assistance</li>
+                                <li>Legal aid and advice</li>
+                                <li>Prison visits</li>
+                                <li>Medical emergency support</li>
+                            </ul>
+                            <div class="service-info">
+                                <p><strong>Available:</strong> 24/7 emergency hotline</p>
+                                <p><strong>Contact:</strong> +7 (495) 123-4567</p>
+                            </div>
+                        </div>
+
+                        <div class="service-card" data-aos="fade-up" data-aos-delay="500">
+                            <div class="service-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <h3>Educational Services</h3>
+                            <ul>
+                                <li>Student visa assistance</li>
+                                <li>Educational document verification</li>
+                                <li>Scholarship information</li>
+                                <li>University admission support</li>
+                            </ul>
+                            <div class="service-info">
+                                <p><strong>Processing Time:</strong> 7-14 business days</p>
+                                <p><strong>Required Documents:</strong> Academic records, admission letter</p>
+                            </div>
+                        </div>
+
+                        <div class="service-card" data-aos="fade-up" data-aos-delay="600">
+                            <div class="service-icon">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <h3>Business Services</h3>
+                            <ul>
+                                <li>Business visa processing</li>
+                                <li>Commercial document authentication</li>
+                                <li>Trade facilitation</li>
+                                <li>Investment guidance</li>
+                            </ul>
+                            <div class="service-info">
+                                <p><strong>Processing Time:</strong> 5-10 business days</p>
+                                <p><strong>Required Documents:</strong> Business registration, invitation letter</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Appointment Section -->
+            <div class="appointment-section">
+                <div class="container">
+                    <div class="appointment-content" data-aos="fade-up" data-aos-duration="800">
+                        <h2>Schedule an Appointment</h2>
+                        <p>To ensure efficient service, we recommend scheduling an appointment for all consular services.</p>
+                        <div class="appointment-info">
+                            <div class="info-item" data-aos="fade-up" data-aos-delay="100">
+                                <i class="fas fa-clock"></i>
+                                <div>
+                                    <h4>Office Hours</h4>
+                                    <p>Monday - Friday: 9:00 AM - 5:00 PM</p>
+                                    <p>Saturday: 9:00 AM - 1:00 PM</p>
+                                </div>
+                            </div>
+                            <div class="info-item" data-aos="fade-up" data-aos-delay="200">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <h4>Contact Information</h4>
+                                    <p>Phone: +7 (495) 123-4567</p>
+                                    <p>Email: consular@mauritania-embassy.ru</p>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#contact" class="btn btn-primary" data-section="contact">Contact Us for Appointment</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section Divider -->
+            <div class="section-divider"></div>
+        </section>
+
+        <!-- Ambassador Section -->
+        <section id="ambassador" class="section">
+            <div class="page-header">
+                <div class="container">
+                    <h1 data-aos="fade-up" data-aos-duration="800">Word from the Ambassador</h1>
+                    <p data-aos="fade-up" data-aos-delay="200">Message from His Excellency, the Ambassador of the Islamic Republic of Mauritania to the Russian Federation</p>
+                </div>
+            </div>
+
+            <div class="ambassador-section">
+                <div class="container">
+                    <div class="ambassador-content">
+                        <div class="ambassador-image" data-aos="fade-right" data-aos-duration="800">
+                            <img src="profile.jpg" alt="Ambassador Photo">
+                            <div class="ambassador-title">
+                                <h3>His Excellency</h3>
+                                <h2>Taleb Chrif Issmelali </h2>
+                                <p>Ambassador of the Islamic Republic of Mauritania to the Russian Federation</p>
+                            </div>
+                        </div>
+                        <div class="ambassador-message" data-aos="fade-left" data-aos-duration="800">
+                            <h2>Welcome Message</h2>
+                            <p>Dear visitors,</p>
+                            <p>It is with great pleasure that I welcome you to the official website of the Embassy of the Islamic Republic of Mauritania in Moscow. Our embassy serves as a vital bridge between Mauritania and the Russian Federation, fostering strong diplomatic relations and providing essential services to our citizens.</p>
+                            
+                            <p>Mauritania and Russia have enjoyed a long-standing relationship based on mutual respect, cooperation, and shared interests. Our embassy is committed to strengthening these ties through various diplomatic, cultural, and economic initiatives.</p>
+                            
+                            <p>We are dedicated to serving the Mauritanian community in Russia and providing comprehensive consular services. Whether you need assistance with passport services, visa applications, document authentication, or any other consular matter, our team is here to help you with professionalism and care.</p>
+                            
+                            <p>I encourage you to explore our website to learn more about our services, upcoming events, and important announcements. We also welcome your feedback and suggestions on how we can better serve our community.</p>
+                            
+                            <p>Thank you for visiting our website, and I look forward to continuing to strengthen the bonds between our two great nations.</p>
+                            
+                            <div class="signature">
+                                <p>With warm regards,</p>
+                                <h4>Taleb Chrif Issmelali</h4>
+                                <p>Ambassador of the Islamic Republic of Mauritania to the Russian Federation</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mission Section -->
+            <div class="mission-section">
+                <div class="container">
+                    <h2 data-aos="fade-up" data-aos-duration="800">Our Mission & Vision</h2>
+                    <div class="mission-grid">
+                        <div class="mission-card" data-aos="fade-up" data-aos-delay="100">
+                            <i class="fas fa-flag"></i>
+                            <h3>Diplomatic Excellence</h3>
+                            <p>Promoting and protecting Mauritania's interests in the Russian Federation through effective diplomacy and international cooperation.</p>
+                        </div>
+                        <div class="mission-card" data-aos="fade-up" data-aos-delay="200">
+                            <i class="fas fa-handshake"></i>
+                            <h3>Bilateral Relations</h3>
+                            <p>Strengthening political, economic, cultural, and social ties between Mauritania and Russia for mutual benefit.</p>
+                        </div>
+                        <div class="mission-card" data-aos="fade-up" data-aos-delay="300">
+                            <i class="fas fa-users"></i>
+                            <h3>Citizen Services</h3>
+                            <p>Providing comprehensive consular services and protection to Mauritanian citizens residing in or visiting Russia.</p>
+                        </div>
+                        <div class="mission-card" data-aos="fade-up" data-aos-delay="400">
+                            <i class="fas fa-globe"></i>
+                            <h3>Cultural Exchange</h3>
+                            <p>Promoting cultural understanding and people-to-people connections between our two nations.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Achievements Section -->
+            <div class="achievements-section">
+                <div class="container">
+                    <h2 data-aos="fade-up" data-aos-duration="800">Key Achievements</h2>
+                    <div class="achievements-timeline">
+                        <div class="timeline-item" data-aos="fade-right" data-aos-delay="100">
+                            <div class="timeline-year">2024</div>
+                            <div class="timeline-content">
+                                <h3>Enhanced Consular Services</h3>
+                                <p>Implemented digital services and streamlined processes for faster document processing and better citizen experience.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item" data-aos="fade-left" data-aos-delay="200">
+                            <div class="timeline-year">2023</div>
+                            <div class="timeline-content">
+                                <h3>Cultural Exchange Programs</h3>
+                                <p>Launched several cultural exchange initiatives promoting Mauritanian culture and heritage in Russia.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item" data-aos="fade-right" data-aos-delay="300">
+                            <div class="timeline-year">2022</div>
+                            <div class="timeline-content">
+                                <h3>Economic Cooperation</h3>
+                                <p>Facilitated significant trade agreements and economic partnerships between Mauritanian and Russian businesses.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item" data-aos="fade-left" data-aos-delay="400">
+                            <div class="timeline-year">2021</div>
+                            <div class="timeline-content">
+                                <h3>Educational Partnerships</h3>
+                                <p>Established scholarship programs and educational exchanges between universities in both countries.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Ambassador Section -->
+            <div class="contact-ambassador">
+                <div class="container">
+                    <div class="contact-content" data-aos="fade-up" data-aos-duration="800">
+                        <h2>Contact the Ambassador</h2>
+                        <p>For official matters or to request a meeting with the Ambassador, please contact our office.</p>
+                        <div class="contact-info">
+                            <div class="contact-item" data-aos="fade-up" data-aos-delay="100">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p>ambassador@mauritania-embassy.ru</p>
+                                </div>
+                            </div>
+                            <div class="contact-item" data-aos="fade-up" data-aos-delay="200">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <h4>Phone</h4>
+                                    <p>+7 (495) 123-4567</p>
+                                </div>
+                            </div>
+                            <div class="contact-item" data-aos="fade-up" data-aos-delay="300">
+                                <i class="fas fa-calendar"></i>
+                                <div>
+                                    <h4>Office Hours</h4>
+                                    <p>Monday - Friday: 9:00 AM - 5:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#contact" class="btn btn-primary" data-section="contact">Send Message</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section Divider -->
+            <div class="section-divider"></div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="page-header">
+                <div class="container">
+                    <h1 data-aos="fade-up" data-aos-duration="800">Contact Us</h1>
+                    <p data-aos="fade-up" data-aos-delay="200">Get in touch with the Embassy of the Islamic Republic of Mauritania in Moscow</p>
+                </div>
+            </div>
+
+            <div class="contact-section">
+                <div class="container">
+                    <div class="contact-content">
+                        <div class="contact-info" data-aos="fade-right" data-aos-duration="800">
+                            <h2>Get in Touch</h2>
+                            <p>We are here to assist you with all your consular and diplomatic needs. Please feel free to contact us using any of the methods below.</p>
+                            
+                            <div class="contact-methods">
+                                <div class="contact-method" data-aos="fade-up" data-aos-delay="100">
+                                    <div class="method-icon">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                    </div>
+                                    <div class="method-content">
+                                        <h3>Address</h3>
+                                        <p>Embassy of the Islamic Republic of Mauritania<br>
+                                        Moscow, Russian Federation<br>
+                                        123456, Moscow</p>
+                                    </div>
+                                </div>
+
+                                <div class="contact-method" data-aos="fade-up" data-aos-delay="200">
+                                    <div class="method-icon">
+                                        <i class="fas fa-phone"></i>
+                                    </div>
+                                    <div class="method-content">
+                                        <h3>Phone</h3>
+                                        <p>Main Office: +7 (495) 123-4567<br>
+                                        Consular Services: +7 (495) 123-4568<br>
+                                        Emergency: +7 (495) 123-4569</p>
+                                    </div>
+                                </div>
+
+                                <div class="contact-method" data-aos="fade-up" data-aos-delay="300">
+                                    <div class="method-icon">
+                                        <i class="fas fa-envelope"></i>
+                                    </div>
+                                    <div class="method-content">
+                                        <h3>Email</h3>
+                                        <p>General: info@mauritania-embassy.ru<br>
+                                        Consular: consular@mauritania-embassy.ru<br>
+                                        Ambassador: ambassador@mauritania-embassy.ru</p>
+                                    </div>
+                                </div>
+
+                                <div class="contact-method" data-aos="fade-up" data-aos-delay="400">
+                                    <div class="method-icon">
+                                        <i class="fas fa-clock"></i>
+                                    </div>
+                                    <div class="method-content">
+                                        <h3>Office Hours</h3>
+                                        <p>Monday - Friday: 9:00 AM - 5:00 PM<br>
+                                        Saturday: 9:00 AM - 1:00 PM<br>
+                                        Sunday: Closed</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-form-container" data-aos="fade-left" data-aos-duration="800">
+                            <div class="contact-form">
+                                <h3>Send us a Message</h3>
+                                <form id="contactForm">
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label for="name">Full Name *</label>
+                                            <input type="text" id="name" name="name" required>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="email">Email Address *</label>
+                                            <input type="email" id="email" name="email" required>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label for="phone">Phone Number</label>
+                                            <input type="tel" id="phone" name="phone">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="subject">Subject *</label>
+                                            <select id="subject" name="subject" required>
+                                                <option value="">Select a subject</option>
+                                                <option value="passport">Passport Services</option>
+                                                <option value="visa">Visa Services</option>
+                                                <option value="consular">Consular Services</option>
+                                                <option value="general">General Inquiry</option>
+                                                <option value="appointment">Appointment Request</option>
+                                                <option value="other">Other</option>
+                                            </select>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="message">Message *</label>
+                                        <textarea id="message" name="message" rows="6" required placeholder="Please provide details about your inquiry..."></textarea>
+                                    </div>
+
+                                    <div class="form-group checkbox-group">
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" id="newsletter" name="newsletter">
+                                            <span class="checkmark"></span>
+                                            I would like to receive updates and news from the Embassy
+                                        </label>
+                                    </div>
+
+                                    <button type="submit" class="btn btn-primary btn-full">
+                                        <i class="fas fa-paper-plane"></i>
+                                        Send Message
+                                    </button>
+                                </form>
+                                
+                                <div id="formMessage" class="form-message"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Map Section -->
+            <div class="map-section">
+                <div class="container">
+                    <h2 data-aos="fade-up" data-aos-duration="800">Find Us</h2>
+                    <div class="map-container" data-aos="fade-up" data-aos-delay="200">
+                        <div class="map-placeholder">
+                            <i class="fas fa-map-marked-alt"></i>
+                            <p>Interactive Map</p>
+                            <p>Embassy of the Islamic Republic of Mauritania<br>Moscow, Russian Federation</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Emergency Contact Section -->
+            <div class="emergency-section">
+                <div class="container">
+                    <div class="emergency-content" data-aos="fade-up" data-aos-duration="800">
+                        <h2>Emergency Contact</h2>
+                        <p>For urgent consular assistance outside office hours, please contact our emergency hotline.</p>
+                        <div class="emergency-info">
+                            <div class="emergency-item" data-aos="fade-up" data-aos-delay="100">
+                                <i class="fas fa-phone-alt"></i>
+                                <div>
+                                    <h3>24/7 Emergency Hotline</h3>
+                                    <p>+7 (495) 123-4569</p>
+                                </div>
+                            </div>
+                            <div class="emergency-item" data-aos="fade-up" data-aos-delay="200">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <h3>Emergency Email</h3>
+                                    <p>emergency@mauritania-embassy.ru</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Mauritania Embassy Moscow</h3>
+                    <p>Strengthening diplomatic relations and serving our citizens in the Russian Federation.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#services" data-section="services">Services</a></li>
+                        <li><a href="#ambassador" data-section="ambassador">Word Ambassador</a></li>
+                        <li><a href="#contact" data-section="contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Moscow, Russia</p>
+                    <p><i class="fas fa-phone"></i> +7 (495) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@mauritania-embassy.ru</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Mauritania Embassy Moscow. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeLoginModal()">&times;</span>
+            <div class="modal-header">
+                <h2>Login to Your Account</h2>
+            </div>
+            <div class="modal-body">
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="loginEmail">Email Address</label>
+                        <input type="email" id="loginEmail" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="loginPassword">Password</label>
+                        <input type="password" id="loginPassword" name="password" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Login</button>
+                </form>
+                <div class="modal-footer">
+                    <p>Don't have an account? <a href="#" onclick="showRegisterForm()">Register here</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeRegisterModal()">&times;</span>
+            <div class="modal-header">
+                <h2>Create Account</h2>
+            </div>
+            <div class="modal-body">
+                <form id="registerForm">
+                    <div class="form-group">
+                        <label for="regName">Full Name</label>
+                        <input type="text" id="regName" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="regEmail">Email Address</label>
+                        <input type="email" id="regEmail" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="regPassword">Password</label>
+                        <input type="password" id="regPassword" name="password" required minlength="6">
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Register</button>
+                </form>
+                <div class="modal-footer">
+                    <p>Already have an account? <a href="#" onclick="showLoginForm()">Login here</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Verification Modal -->
+    <div id="verificationModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeVerificationModal()">&times;</span>
+            <div class="modal-header">
+                <h2>Verify Your Email</h2>
+            </div>
+            <div class="modal-body">
+                <p>Please enter the verification code sent to your email address.</p>
+                <form id="verificationForm">
+                    <div class="form-group">
+                        <label for="verificationCode">Verification Code</label>
+                        <input type="text" id="verificationCode" name="code" required maxlength="6" pattern="[0-9]{6}">
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Verify Email</button>
+                </form>
+                <div class="modal-footer">
+                    <p>Didn't receive the code? <a href="#" onclick="resendCode()">Resend</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+        <!-- Floating Particles -->
+        <div class="floating-particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+
+        <!-- Decorative Shapes -->
+        <div class="decorative-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+        </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
